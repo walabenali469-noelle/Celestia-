@@ -1,0 +1,467 @@
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Georgia,serif;
+background:#050615;
+color:white;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+#home{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+background:radial-gradient(circle,#202052,#050615 65%);
+}
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+background-image:radial-gradient(circle,#ffffff 1px,transparent 1px);
+background-size:90px 90px;
+opacity:.4;
+animation:moveStars 20s linear infinite;
+}
+
+.intro{
+position:relative;
+z-index:2;
+}
+
+.moon{
+font-size:85px;
+animation:float 4s infinite ease-in-out;
+text-shadow:0 0 30px #d8ddff;
+}
+
+h1{
+font-size:clamp(50px,9vw,100px);
+font-weight:normal;
+letter-spacing:8px;
+margin:20px 0;
+text-shadow:0 0 30px #aab6ff;
+}
+
+.intro p{
+color:#b9bdd8;
+font-size:19px;
+margin-bottom:35px;
+}
+
+.intro a,
+.menu-page .back,
+.content-box a,
+.final a{
+display:inline-block;
+padding:14px 30px;
+border:1px solid #aab6ff;
+border-radius:30px;
+transition:.4s;
+}
+
+.intro a:hover,
+.menu-page .back:hover,
+.content-box a:hover,
+.final a:hover{
+background:#ffffff15;
+box-shadow:0 0 30px #8d9aff;
+transform:translateY(-4px);
+}
+
+#universe{
+min-height:100vh;
+padding:90px 7%;
+background:radial-gradient(circle,#11113c,#050615);
+}
+
+#universe h2{
+text-align:center;
+font-size:50px;
+font-weight:normal;
+}
+
+.subtitle{
+text-align:center;
+color:#9298b8;
+margin:15px 0 45px;
+}
+
+.sky{
+height:560px;
+max-width:1100px;
+margin:auto;
+position:relative;
+border:1px solid #ffffff15;
+border-radius:35px;
+background:radial-gradient(circle,#18184d,#070719);
+overflow:hidden;
+box-shadow:0 0 80px #6c74ff20;
+}
+
+.object{
+position:absolute;
+font-size:40px;
+transition:.5s;
+animation:twinkle 2s infinite alternate;
+}
+
+.object:hover{
+transform:scale(1.5);
+filter:drop-shadow(0 0 20px white);
+}
+
+.star1{
+top:15%;
+left:15%;
+}
+
+.moon1{
+top:23%;
+right:15%;
+}
+
+.letter{
+top:52%;
+left:32%;
+}
+
+.mirror{
+bottom:18%;
+right:25%;
+}
+
+.planet{
+top:39%;
+left:47%;
+font-size:95px;
+animation:float 4s infinite ease-in-out;
+}
+
+.tiny-star{
+position:absolute;
+font-size:22px;
+animation:twinkle 2s infinite alternate;
+}
+
+.t1{
+top:20%;
+left:45%;
+}
+
+.t2{
+top:65%;
+left:20%;
+}
+
+.t3{
+top:75%;
+left:60%;
+}
+
+.t4{
+top:30%;
+right:35%;
+}
+
+.t5{
+bottom:15%;
+right:10%;
+}
+
+.hint{
+text-align:center;
+color:#73799d;
+margin-top:20px;
+font-size:14px;
+}
+
+.menu-page{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:70px 7%;
+background:radial-gradient(circle,#1d1d54,#050615);
+}
+
+.menu-content{
+max-width:800px;
+}
+
+.big-icon{
+font-size:80px;
+display:block;
+margin-bottom:25px;
+animation:float 4s infinite ease-in-out;
+}
+
+.menu-content h2{
+font-size:60px;
+font-weight:normal;
+margin-bottom:20px;
+}
+
+.menu-content>p{
+color:#aeb3d1;
+font-size:20px;
+line-height:1.8;
+}
+
+.choices{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin:45px 0;
+}
+
+.choices a{
+padding:30px 20px;
+border:1px solid #ffffff18;
+border-radius:22px;
+background:#ffffff05;
+transition:.4s;
+}
+
+.choices a:hover{
+transform:translateY(-8px);
+background:#ffffff10;
+box-shadow:0 15px 40px #00000050;
+}
+
+.choices span{
+display:block;
+font-size:40px;
+margin-bottom:15px;
+}
+
+.menu-page .back{
+color:#aeb6ff;
+}
+
+.content-page{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:80px 7%;
+}
+
+.content-box{
+max-width:750px;
+}
+
+.content-box h2{
+font-size:55px;
+font-weight:normal;
+margin-bottom:30px;
+}
+
+.content-box>p{
+font-size:20px;
+line-height:1.9;
+color:#b5b9d3;
+margin-bottom:20px;
+}
+
+.content-box a{
+margin-top:25px;
+color:#b4bcff;
+}
+
+.stars-page{
+background:radial-gradient(circle,#24245d,#080817);
+}
+
+.moon-page{
+background:radial-gradient(circle,#11183f,#050615);
+}
+
+.letter-page{
+background:radial-gradient(circle,#3b2145,#090612);
+}
+
+.mirror-page{
+background:radial-gradient(circle,#202542,#050615);
+}
+
+.planet-page{
+background:radial-gradient(circle,#163d46,#050615);
+}
+
+.poetry-page{
+background:radial-gradient(circle,#191943,#050615);
+}
+
+.poem{
+font-size:22px;
+line-height:2;
+font-style:italic;
+color:#d4d7ef;
+margin:30px auto;
+padding:25px;
+border-left:2px solid #9da8ff;
+}
+
+.fun-page{
+background:radial-gradient(circle,#30224a,#050615);
+}
+
+.fact{
+padding:22px;
+margin:15px 0;
+border:1px solid #ffffff15;
+border-radius:18px;
+background:#ffffff08;
+color:#c4c7dc;
+line-height:1.7;
+}
+
+.final{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:radial-gradient(circle,#29295f,#050615);
+}
+
+.final h2{
+font-size:65px;
+font-weight:normal;
+}
+
+.final p{
+color:#b3b7d2;
+font-size:20px;
+line-height:1.8;
+margin:25px 0 35px;
+}
+
+.constellation{
+font-size:35px;
+line-height:2;
+letter-spacing:15px;
+animation:glow 3s infinite alternate;
+}
+
+footer{
+padding:35px;
+text-align:center;
+background:#03030b;
+color:#686d8c;
+line-height:2;
+}
+
+@keyframes moveStars{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-100px);
+}
+}
+
+@keyframes twinkle{
+from{
+opacity:.3;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1.2);
+}
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 5px white;
+}
+to{
+text-shadow:0 0 30px #aab6ff;
+}
+}
+
+@media(max-width:800px){
+
+.choices{
+grid-template-columns:1fr;
+}
+
+.sky{
+height:500px;
+}
+
+.menu-content h2{
+font-size:45px;
+}
+
+.content-box h2{
+font-size:45px;
+}
+
+}
+
+@media(max-width:500px){
+
+#universe{
+padding:60px 5%;
+}
+
+.sky{
+height:450px;
+}
+
+.planet{
+left:38%;
+font-size:70px;
+}
+
+.object{
+font-size:30px;
+}
+
+.room-page{
+padding:60px 5%;
+}
+
+.content-box>p{
+font-size:18px;
+}
+
+.poem{
+font-size:19px;
+}
+
+.final h2{
+font-size:48px;
+}
+
+}
